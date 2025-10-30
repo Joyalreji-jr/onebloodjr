@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Account - OneBlood</title>
+    <link rel="stylesheet" href="blstyle.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <a href="blindex.html" class="logo">OneBlood🩸</a>
+        <ul>
+          <li><a href="blindex.html">Home</a></li>
+          <li><a href="blindex.html">Find a Donor</a></li>
+          <li><a href="bemergency.html">Emergency Services</a></li>
+          <li><a href="babout.html">About Us</a></li>
+        </ul>
+        <div class="nav-buttons">
+          <a href="blogin.html" class="btn btn-secondary">Login</a>
+          <a href="bregister.html" class="btn btn-primary">Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="content-section">
+        <div class="container">
+          <h2>Create Your OneBlood Account</h2>
+          <p>
+            Create an account to log in and manage your donor profile.
+          </p>
+          <form action="register.php" method="POST" class="card">
+        <div class="form-group">
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Register</button>
+</form>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <p>&copy; 2025 OneBlood. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

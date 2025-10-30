@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - OneBlood</title>
+    <link rel="stylesheet" href="blstyle.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .password-wrapper {
+        position: relative;
+        width: 100%;
+      }
+      .password-wrapper input {
+        padding-right: 45px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      .toggle-password {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        user-select: none;
+        font-size: 20px;
+      }
+      input[type="password"]::-ms-reveal {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body class="login-page-body">
+    <div class="login-container">
+      <div class="login-card">
+        <a href="blindex.html" class="logo">OneBlood🩸</a>
+        <h2>Welcome Back!</h2>
+        <p>Sign in to continue to your account.</p>
+
+        <!-- ✅ Form connects to backend -->
+       <form action="login.php" method="POST" class="card">
+  <div class="form-group">
+    <label for="email">Email address</label>
+    <input id="email" type="email" name="email" required />
+  </div>
+  <div class="form-group">
+    <label for="password">Password</label>
+    <input id="password" type="password" name="password" required />
+  </div>
+  <button type="submit" class="btn btn-primary">Login</button>
+</form>
+
+      </div>
+    </div>
+
+    <script>
+      const togglePassword = document.querySelector("#togglePassword");
+      const password = document.querySelector("#password");
+
+      togglePassword.addEventListener("click", function () {
+        const type = password.getAttribute("type") === "password" ? "text" : "password";
+        password.setAttribute("type", type);
+        this.textContent = type === "password" ? "👁️" : "🙈";
+      });
+    </script>
+  </body>
+</html>

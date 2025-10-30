@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Services - OneBlood</title>
+    <link rel="stylesheet" href="blstyle.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <a href="blindex.html" class="logo">OneBlood🩸</a>
+        <ul>
+          <li><a href="blindex.html">Home</a></li>
+          <li><a href="blindex.html">Find a Donor</a></li>
+          <li><a href="bemergency.html">Emergency Services</a></li>
+          <li><a href="babout.html">About Us</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+          <a href="blogin.html" class="btn btn-secondary">Login</a>
+          <a href="donor-registration.html" class="btn btn-primary">Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="content-section">
+        <div class="container">
+          <h2>Find Emergency Services</h2>
+          <p>
+            Select your location to find the nearest ambulance or medical
+            services.
+          </p>
+
+          <form action="emergency_request.php" method="POST" class="card">
+  <input name="name" required placeholder="Your Name" />
+  <input name="contact" required placeholder="Contact number" />
+  <select name="blood_group" required> ... </select>
+  <input name="city" placeholder="City" />
+  <textarea name="location" placeholder="Location details"></textarea>
+  <textarea name="details" placeholder="More details"></textarea>
+  <button type="submit">Submit Emergency</button>
+</form>
+
+
+          <div id="results" class="results-container">
+            <h3>Available Services Near You:</h3>
+            <p class="placeholder-text">
+              Your search results will appear here once you submit the form.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <p>&copy; 2025 OneBlood. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="bscript.js"></script>
+  </body>
+</html>

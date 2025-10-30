@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donor Registration - OneBlood</title>
+    <link rel="stylesheet" href="blstyle.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <a href="blindex.html" class="logo">OneBlood🩸</a>
+        <ul>
+          <li><a href="blindex.html">Home</a></li>
+          <li><a href="blindex.html">Find a Donor</a></li>
+          <li><a href="bemergency.html">Emergency Services</a></li>
+          <li><a href="babout.html">About Us</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+          <a href="blogin.html" class="btn btn-secondary">Login</a>
+          <a href="bregister.html" class="btn btn-primary">Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="content-section">
+        <div class="container">
+          <h2>Become a Blood Donor</h2>
+          <p>
+            Please fill out the form below to register as a hero in our
+            community.
+          </p>
+
+          <!-- 
+            FIX 1: Added <form> tag with action and method.
+            It will send its data to a new file: "save_donor_details.php"
+          -->
+          <form id="donorForm" class="request-form card" action="save_donor_details.php" method="POST">
+  <div class="form-row">
+    <div class="form-group">
+      <label for="firstName">First Name:</label>
+      <input type="text" id="firstName" name="firstName" required />
+    </div>
+    <div class="form-group">
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" name="lastName" />
+    </div>
+    <div class="form-group">
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" />
+    </div>
+    <div class="form-group">
+      <label for="gender">Gender:</label>
+      <select id="gender" name="gender">
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="blood_group">Blood Group:</label>
+      <select id="blood_group" name="blood_group" required>
+        <option value="">Select</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="address">Address:</label>
+      <textarea id="address" name="address"></textarea>
+    </div>
+    <div class="form-group">
+      <label for="city">City:</label>
+      <input id="city" name="city" type="text" />
+    </div>
+    <div class="form-group">
+      <label for="contactNumber">Contact Number:</label>
+      <input id="contactNumber" name="contactNumber" type="text" required />
+    </div>
+    <div class="form-group">
+      <label for="lastDonationDate">Last Blood Donated Date:</label>
+      <input type="date" id="lastDonationDate" name="lastDonationDate" />
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn-primary btn-full">Register and See Next Donation Date</button>
+</form>
+
+          <!-- This result area will no longer work without the JS file.
+               We can make the PHP script show a success message. -->
+          <div id="resultArea" class="results-container" style="display: none">
+            <h3>Thank You for Registering! ❤️</h3>
+            <p id="resultMessage"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <p>&copy; 2025 OneBlood. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- I have removed the link to donor-script.js since we are
+         using a standard PHP form submission now. -->
+    <!-- <script src="donor-script.js"></script> -->
+  </body>
+</html>
